@@ -1,0 +1,74 @@
+
+
+/* start testimonials */
+.testimonials {
+    background-color: #FFFFFF;
+  }
+  
+  .testimonials .container {
+    width: 95%;
+  }
+  
+  .testimonials .container .badge-title {
+    background-color: var(--bg-color-span);
+    font-size: 14px;
+    color: #ea580c;
+    font-weight: 500;
+  }
+  
+  .testimonials .container .title h2 span {
+    background: linear-gradient(to right, #E7560C, #C7440C);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .testimonials .container .title h2 {
+    color: #7c2d12;
+    font-size: 48px;
+    font-weight: 900;
+  }
+  
+  .testimonials .container .title p {
+    font-size: 20px;
+    color: var(--color-text);
+    font-weight: 400;
+  }
+  
+  .testimonials .accordion .accordion-button {
+    padding: 40px 35px;
+  }
+  
+  .accordion-button {
+    background-color: transparent !important;
+    color: inherit !important;
+    box-shadow: none !important;
+    outline: none !important;
+    color: #7c2d12 !important;
+    font-size: 20px !important;
+    font-weight: 600 !important;
+    transition: all .3s;
+  }
+  
+  .accordion-button:hover,
+  .accordion-button:focus,
+  .accordion-button:active {
+    background-color: transparent !important;
+    color: inherit !important;
+    box-shadow: none !important;
+    outline: none !important;
+  }
+  
+  .accordion-button:hover {
+    border: solid 1px#F8CCB6 !important;
+    background-color: #F9FAFB !important;
+  }
+  
+  .testimonials .accordion-body {
+    color: #4a5565 !important;
+    font-size: 18px !important;
+  }
+  
+  .testimonials .accordion-body p i {
+    color: #EA580C;
+  }
+  
